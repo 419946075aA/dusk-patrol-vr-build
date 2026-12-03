@@ -17,11 +17,11 @@ android {
         }
     }
 
-    compileSdkVersion 35
+    compileSdkVersion 34
     buildToolsVersion '34.0.0'
     defaultConfig {
         minSdkVersion 29
-        targetSdkVersion 22
+        targetSdkVersion 29
     }
 
     lintOptions {
