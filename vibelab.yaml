@@ -1,0 +1,49 @@
+app:
+  id: "7714350971555610624"
+  name: 暮色巡航 VR（Dusk Patrol VR）
+  slogan: 坐进真实 3D 座舱，飞越黄昏群岛上空的 VR 空战体验
+  description: |
+    《暮色巡航 VR》是一款为 PICO 4 / PICO Space Pro 打造的全沉浸座舱空战体验。
+    玩家坐进一架手工搭建的战斗机座舱，在黄昏群岛之上执行一次完整任务：
+    跟随航点穿越峡谷、在湖面低空侦察、迎击三波敌机、最后跟着绿色信标返航撤收。
+
+    【座舱即界面】仪表、雷达、警告灯都是真实的 3D 物体，没有一块贴在脸上的 UI 屏幕；
+    目标锁定框、敌机方位、返航信标直接标注在空间里，玩家靠转头与视线就能索敌。
+
+    【程序化世界】地形、云层与海面由自研光线步进着色器实时生成（2048² 高度场 +
+    512² 云场），不使用任何贴图，因此在移动端 XR 上仍能稳定 80–90fps。
+
+    【为晕动做好准备】追尾与座舱双视角、可开关的舒适横滚、视角随头显平滑、
+    输入去抖、只在暂停时切换渲染分辨率，第一次玩 VR 的人也能坐得住。
+
+    操作：左摇杆转向与俯仰，右扳机加力，A 发射导弹，B 横滚，左扳机切换目标，
+    MENU 暂停；左摇杆按下可切换僚机指令（攻击 / 掩护 / 集合）。
+  tags: [ vibelab_server_vibe_app_tag_action_shooter ]
+  category: game
+  icon: vibelab-assets/icon.png
+  landscape: vibelab-assets/landscape.png
+  detail_images:
+    - vibelab-assets/detail-1.png
+    - vibelab-assets/detail-2.png
+    - vibelab-assets/detail-3.png
+
+version:
+  name: 1.0.0
+  notes: 首次发布：完整任务流程（航点 / 低空侦察 / 三波空战 / 返航）+ 双视角 + 中文菜单。
+  contact_email: 419946075@qq.com
+  review_notes: |
+    设备：PICO 4 或 PICO Space Pro（PICO OS 6.x，Android 10+）。
+    启动后默认进入追尾视角，菜单可选「开始任务」走完整流程，或「快速空战」直接三波。
+    摇杆转向 + 右扳机加力；A 发射导弹；B 横滚；左扳机切换目标；MENU 暂停。
+    低空侦察环节：飞到湖面青色圆环上方，把高度压到 260m 以下停留 3 秒。
+    如感觉晕动，可在设置中开启「舒适横滚」或切换回追尾视角。
+
+build:
+  repo_url: https://github.com/419946075aA/dusk-patrol-vr
+  repo_visibility: public
+  commit_sha: 97eb721f09522b7e2a9af32bcbd7e236a8988b06
+  tech_stack: unity
+  ai_tool: DeepSeek Harness
+  ai_model: deepseek-flash
+  features: [ controller_support ]
+  teammates: []

@@ -1,0 +1,8 @@
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-pngs-0 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\build\generated\res\pngs\release
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-resValues-1 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\build\generated\res\resValues\release
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-rs-2 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\build\generated\res\rs\release
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-mergeReleaseResources-3 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-mergeReleaseResources-4 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-merged_res-5 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\build\intermediates\merged_res\release
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-xrmanifest.androidlib-6 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\res
+com.UnityTechnologies.XR.Manifest.xrmanifest.androidlib-release-7 F:\dusk-patrol-vr\unityLibrary\xrmanifest.androidlib\src\release\res
